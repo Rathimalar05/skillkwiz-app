@@ -1,0 +1,8 @@
+SKILLKWIZ - DUMMY CANDIDATE REPORT
+
+Candidate: Demo Candidate
+Assessment: C# and SQL
+Percentile Score: 85
+Status: Verified
+
+This is a demonstration report downloaded from the SkillKwiz website.
